@@ -4,6 +4,8 @@ Self-hosted automations for AI-assisted lead qualification using n8n, AnythingLL
 
 ## Project overview
 
+[View the project post on LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7534572784761409537/).
+
 [Read the five-page project case study (PDF)](docs/Local_AI_GTM_Qualification_Engine.pdf) for the business problem, technology stack, workflow screenshot, architecture and intended impact. The PDF is included unchanged, including its content provenance metadata. It is a portfolio overview; use the JSON and configuration guide for the actual implementation details.
 
 ## Available automations
